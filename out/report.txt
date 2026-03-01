@@ -1,0 +1,20 @@
+=== RAPPORT GLOBAL ===
+Généré le : 27/02/2026 11:55:50
+Répertoire : data
+
+Fichier : input.txt
+  Taille     : 449 octets
+  Lignes     : 5
+  Mots       : 69
+  Moy. mots  : 5.46 caractères
+
+Fichier : input2.txt
+  Taille     : 483 octets
+  Lignes     : 7
+  Mots       : 67
+  Moy. mots  : 6.13 caractères
+
+--- Totaux ---
+Nb fichiers : 2
+Total lignes : 12
+Total mots  : 136

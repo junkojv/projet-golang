@@ -1,0 +1,11 @@
+=== INDEX DES FICHIERS ===
+Généré le : 27/02/2026 11:55:52
+
+Chemin : data/input.txt
+  Taille : 449 octets
+  Date   : 26/02/2026 10:33:26
+
+Chemin : data/input2.txt
+  Taille : 483 octets
+  Date   : 27/02/2026 09:28:58
+
